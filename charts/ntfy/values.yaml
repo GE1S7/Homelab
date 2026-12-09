@@ -1,4 +1,4 @@
 ntfy:
   ntfy:
-    baseUrl: https://nfty.tuxedo-bonytongue.ts.net
+    baseUrl: https://ntfy.tuxedo-bonytongue.ts.net
     enableMetrics: true
