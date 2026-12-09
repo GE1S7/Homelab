@@ -7,7 +7,6 @@ metadata:
     tailscale.com/proxy-group: ingress-proxies
     # Sets the MagicDNS hostname for the Tailscale Service
     tailscale.com/hostname: ntfy
-    tailscale.com/expose: "true"
 spec:
   selector:
     app: ntfy-ntfy
