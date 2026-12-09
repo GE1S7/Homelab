@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ntfy-tailscale
+  annotations:
+    # Links the Service to the ProxyGroup
+    tailscale.com/proxy-group: ingress-proxies
+    # Sets the MagicDNS hostname for the Tailscale Service
+    tailscale.com/hostname: ntfy
+spec:
+  selector:
+    app: ntfy-ntfy
+  ports:
+    - name: http
+      port: 80
+      targetPort: 80
+  type: LoadBalancer
+  loadBalancerClass: tailscale
+
