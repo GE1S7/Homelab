@@ -9,7 +9,9 @@ metadata:
     tailscale.com/hostname: ntfy
 spec:
   selector:
-    app: ntfy
+    app.kubernetes.io/name: ntfy
+    app.kubernetes.io/instance: ntfy
+    app.kubernetes.io/component: server
   ports:
     - name: http
       port: 80
