@@ -9,11 +9,11 @@ metadata:
     tailscale.com/hostname: ntfy
 spec:
   selector:
-    app: ntfy-ntfy
+    app: ntfy
   ports:
     - name: http
       port: 80
-      targetPort: 2586
+      targetPort: http
   type: LoadBalancer
   loadBalancerClass: tailscale
 
