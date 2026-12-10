@@ -1,0 +1,8 @@
+apiVersion: v2
+name: silverbullet
+type: application
+version: 0.0.1
+dependencies:
+  - name: silverbullet
+    repository: oci://ghcr.io/quenchworks/charts
+    version: 0.0.4

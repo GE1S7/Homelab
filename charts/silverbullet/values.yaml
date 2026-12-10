@@ -1,0 +1,21 @@
+silverbullet:
+  auth:
+    enabled: true
+  extraEnvVars:
+    - name: TZ
+      value: Europe/Warsaw
+  persistence:
+    enabled: true
+    size: 1Gi
+  service:
+    type: ClusterIP
+    port: 3000
+  ingress:
+    enabled: false
+  resources:
+    requests:
+      cpu: 20m
+      memory: 64Mi
+    limits:
+      cpu: 1
+      memory: 512Mi
